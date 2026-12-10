@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded",function(){var b=document.createEle
    점검 모드 줄보다 **아래**에 둬야 한다 — 점검 주소에서는 저장소가 비어 처음 온 손님처럼 불러야 해서 */
 try{window.P1U="/pics1.json?v=4bba8d974b";if(!localStorage.getItem("gmpx-pics"))window.__P1=fetch(window.P1U).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preload" href="/data.json?v=d73e386bec" as="fetch" crossorigin="anonymous" referrerpolicy="same-origin">
+<link rel="preload" href="/data.json?v=357dd2a5ce" as="fetch" crossorigin="anonymous" referrerpolicy="same-origin">
 <link rel="preload" href="/big/28438.jpg" as="image">
 <link rel="preload" href="/big/35032.jpg" as="image">
 <link rel="preload" href="/big/3098-018dc713.jpg" as="image">
@@ -1259,7 +1259,7 @@ async function derive(pw, salt){
 let KEY = null;
 
 async function unlock(pw, remember){
-  if (OPEN) return await (await fetch("/data.json?v=d73e386bec",
+  if (OPEN) return await (await fetch("/data.json?v=357dd2a5ce",
                                       {referrerPolicy: "same-origin"})).json();
   const buf = await (await fetch("data.bin", {cache:"no-cache"})).arrayBuffer();
   const raw = new Uint8Array(buf);
